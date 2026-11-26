@@ -14,4 +14,4 @@ For example, a contact-formatting skill can keep the original record order, dupl
 
 **₹210, one-time purchase.** Includes the installable SkillPort skill, a worked example, and a packaging helper.
 
-The checkout link will appear here when buyer delivery has been verified.
+[Buy SkillPort on Payhip for ₹210](https://payhip.com/b/dYsrR).
